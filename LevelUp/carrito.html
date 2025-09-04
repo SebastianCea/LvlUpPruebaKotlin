@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Compras - LevelUp</title>
+  <!-- Bootswatch Darkly -->
+  <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/darkly/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">🎮 LevelUp</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Inicio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="carrito.html">🛒 Carrito</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CARRITO -->
+  <div class="container mt-5">
+    <h2 class="text-center mb-4">🛒 Carrito de Compras</h2>
+
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover align-middle">
+        <thead class="table-primary text-center">
+          <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+            <th>Subtotal</th>
+            <th>Acción</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Ejemplo de producto en el carrito -->
+          <tr>
+            <td>Juegos de Mesa Catan</td>
+            <td>$29.990 CLP</td>
+            <td>
+              <input type="number" class="form-control text-center" value="1" min="1">
+            </td>
+            <td>$29.990 CLP</td>
+            <td class="text-center">
+              <button class="btn btn-danger btn-sm">Eliminar</button>
+            </td>
+          </tr>
+          <tr>
+            <td>Controlador Inalámbrico Xbox Series X</td>
+            <td>$59.990 CLP</td>
+            <td>
+              <input type="number" class="form-control text-center" value="2" min="1">
+            </td>
+            <td>$119.980 CLP</td>
+            <td class="text-center">
+              <button class="btn btn-danger btn-sm">Eliminar</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- TOTAL -->
+    <div class="d-flex justify-content-end mt-4">
+      <div class="card p-3 shadow-sm" style="min-width: 300px;">
+        <h5>Resumen de compra</h5>
+        <p class="mb-1">Subtotal: <strong>$149.970 CLP</strong></p>
+        <p class="mb-1">Envío: <strong>$5.000 CLP</strong></p>
+        <hr>
+        <p class="mb-1">Total: <strong>$154.970 CLP</strong></p>
+        <button class="btn btn-success w-100 mt-2">Finalizar Compra</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-center text-white py-3 mt-5">
+    <p class="mb-0">© 2025 LevelUp - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
